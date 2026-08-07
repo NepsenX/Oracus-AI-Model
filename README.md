@@ -17,6 +17,7 @@
 ![Last Commit](https://img.shields.io/github/last-commit/NepsenX/Oracus-AI)
 ![Repo Size](https://img.shields.io/github/repo-size/NepsenX/Oracus-AI)
 
+
 ## Oracus AI — The Autonomous Agentic ASI Model(Coming Soon)
 
 **Oracus AI** is the world’s first fully autonomous, self-training, self-evolving, and self-thinking agentic intelligence model. It transcends traditional large language models by unifying **vision, language, and action (VLA)** into a single, continuous cognitive pipeline.
