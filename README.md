@@ -25,7 +25,7 @@
 Unlike static models, Oracus AI dynamically adapts to its environment, executes complex physical automations, and refines its own reasoning patterns through self-reflection—without requiring human intervention. It is the foundational intelligence architecture for next-generation robotics, smart factories, autonomous vehicles, and enterprise-grade AI systems.
 
 > **Main AI model of NepsenX Intelligence**  
-> Visit: [https://oracus.pages.dev](https://oracus.pages.dev)
+> Visit: [https://oracus.nepsenx.us.ci](https://oracus.nepsenx.us.ci)
 
 ---
 
